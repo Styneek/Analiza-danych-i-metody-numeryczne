@@ -117,7 +117,7 @@ y_neville_plot = [neville_value(x_nodes, y_nodes, xi) for xi in x_plot]
 
 plt.plot(x_plot, y_lagrange_plot, label="Lagrange", color="blue", linewidth=6, alpha=0.3)
 plt.plot(x_plot, y_newton_plot, "--", label="Newton", color="orange", linewidth=3)
-plt.plot(x_plot, y_neville_plot, ":", label="Neville (Twój)", color="black", linewidth=2)
+plt.plot(x_plot, y_neville_plot, ":", label="Neville", color="black", linewidth=2)
 plt.scatter(x_nodes, y_nodes, color="red", zorder=3, label="Węzły")
 plt.xlabel("x")
 plt.ylabel("P(x)")
