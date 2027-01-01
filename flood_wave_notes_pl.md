@@ -1,4 +1,4 @@
-# Notatka — fala wezbraniowa (projekt2.py)
+# Notatka — fala wezbraniowa (flood_wave.py)
 
 ---
 
